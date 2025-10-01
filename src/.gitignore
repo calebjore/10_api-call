@@ -1,0 +1,11 @@
+# secrets
+.env
+token.json
+.token*
+.cache/
+*.pem
+*.p12
+*.crt
+*.key
+# jupyter
+.ipynb_checkpoints/
